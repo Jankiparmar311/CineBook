@@ -38,20 +38,22 @@ CineBook is a movie ticket booking web application built to explore Firebase and
 ## 📸 Screenshots
 
 ### Movie Listing
-![Movies](screenshots/movie-list.png)
+<img width="1427" height="818" alt="Movies List" src="https://github.com/user-attachments/assets/0c8b3f3d-757b-417d-8d3f-5c90ed06075a" />
 
 ### Movie Details
-![Details](screenshots/movie-detail.png)
+<img width="1435" height="704" alt="Movie Detail Page" src="https://github.com/user-attachments/assets/d76e6900-37f8-470e-8868-7df17428ecd6" />
 
 ### Seat Booking
-![Seat Booking](screenshots/seat-booking.png)
+<img width="1437" height="726" alt="Booking" src="https://github.com/user-attachments/assets/9e6ea11c-28d5-4bdf-9866-f13434ad150b" />
+<img width="1403" height="753" alt="Seat View" src="https://github.com/user-attachments/assets/88a8ef0c-76f7-4bbe-be10-38f99c8ca8cc" />
+
 
 ---
 
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/yourusername/cinebook.git
+git clone https://github.com/Jankiparmar311/CineBook.git
 cd cinebook
 npm install
 npm start
