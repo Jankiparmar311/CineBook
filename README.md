@@ -1,12 +1,57 @@
-# React + Vite
+# 🎬 CineBook — Movie Ticket Booking App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🌍 Live Demo
+https://cinebook-272a1.web.app/
 
-Currently, two official plugins are available:
+CineBook is a movie ticket booking web application built to explore Firebase and real-time seat booking functionality. Users can browse movies, view details, and book seats in real time.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+⚠️ Note: Project is currently in progress.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Features
+- Firebase authentication
+- Movie list using public movie API
+- Movie detail page
+- Real-time seat booking using Firestore
+- Responsive UI with Tailwind CSS
+
+---
+
+## 🛠 Tech Stack
+- React.js
+- Tailwind CSS
+- Firebase Authentication
+- Firestore Database
+- Firebase Hosting
+- Movie Public API
+
+---
+
+## 🔥 Firebase Features Used
+- Authentication
+- Firestore database
+- Hosting
+
+---
+
+## 📸 Screenshots
+
+### Movie Listing
+![Movies](screenshots/movie-list.png)
+
+### Movie Details
+![Details](screenshots/movie-detail.png)
+
+### Seat Booking
+![Seat Booking](screenshots/seat-booking.png)
+
+---
+
+## ⚙️ Installation
+
+```bash
+git clone https://github.com/yourusername/cinebook.git
+cd cinebook
+npm install
+npm start
